@@ -2,1071 +2,1168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Jayashree P O | Portfolio</title>
-    <meta name="description" content="Jayashree P O - Electronics and Communication Engineering Student, Developer and Technology Enthusiast.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --navy: #171a35;
-            --lavender: #a99bdc;
-            --lavender-light: #eeeafd;
-            --cream: #faf8f4;
-            --white: #ffffff;
-            --text: #34364d;
-            --muted: #77788b;
-            --border: #e8e4f0;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'DM Sans', sans-serif;
-            background: var(--cream);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .container {
-            width: min(1120px, 90%);
-            margin: auto;
-        }
-
-        /* NAVBAR */
-        header {
-            background: rgba(250,248,244,0.95);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 1px solid var(--border);
-        }
-
-        nav {
-            min-height: 76px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 27px;
-            font-weight: 700;
-            color: var(--navy);
-        }
-
-        .logo span {
-            color: var(--lavender);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 25px;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links a {
-            font-size: 14px;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #8d7bc7;
-        }
-
-        /* HERO */
-        .hero {
-            padding: 100px 0 90px;
-            background: linear-gradient(125deg, #f9f6f2, #eeebfa);
-        }
-
-        .hero-content {
-            display: grid;
-            grid-template-columns: 1.4fr 0.8fr;
-            align-items: center;
-            gap: 60px;
-        }
-
-        .eyebrow {
-            color: #8b79c4;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-
-        .hero h1 {
-            font-family: 'Playfair Display', serif;
-            color: var(--navy);
-            font-size: clamp(42px, 6vw, 68px);
-            line-height: 1.15;
-            margin-bottom: 20px;
-        }
-
-        .hero h1 span {
-            color: #9685ce;
-        }
-
-        .hero-description {
-            max-width: 580px;
-            color: var(--muted);
-            font-size: 16px;
-            margin-bottom: 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 12px 23px;
-            border-radius: 7px;
-            font-size: 14px;
-            font-weight: 700;
-            display: inline-block;
-            transition: 0.3s;
-            border: 1px solid var(--navy);
-        }
-
-        .btn-primary {
-            background: var(--navy);
-            color: white;
-        }
-
-        .btn-primary:hover {
-            background: #34385d;
-            transform: translateY(-3px);
-        }
-
-        .btn-outline {
-            color: var(--navy);
-        }
-
-        .btn-outline:hover {
-            background: var(--lavender-light);
-        }
-
-        .hero-card {
-            background: var(--navy);
-            border-radius: 22px;
-            padding: 45px 25px;
-            color: white;
-            text-align: center;
-            box-shadow: 0 20px 50px rgba(23,26,53,0.15);
-        }
-
-        .initials {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #c8b9f3, #8c7bc6);
-            display: grid;
-            place-items: center;
-            margin: 0 auto 24px;
-            color: var(--navy);
-            font-family: 'Playfair Display', serif;
-            font-size: 54px;
-            font-weight: 700;
-        }
-
-        .hero-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 24px;
-        }
-
-        .hero-card p {
-            color: #d4d2e6;
-            font-size: 13px;
-            margin-top: 8px;
-        }
-
-        /* COMMON SECTIONS */
-        section {
-            padding: 85px 0;
-        }
-
-        .section-heading {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .section-heading .eyebrow {
-            margin-bottom: 8px;
-        }
-
-        .section-heading h2 {
-            font-family: 'Playfair Display', serif;
-            color: var(--navy);
-            font-size: 38px;
-        }
-
-        .section-heading p {
-            color: var(--muted);
-            margin-top: 10px;
-        }
-
-        /* ABOUT */
-        .about-content {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-            font-size: 16px;
-            color: var(--muted);
-        }
-
-        .about-content p + p {
-            margin-top: 15px;
-        }
-
-        /* SKILLS */
-        .skills-section {
-            background: #f0edf8;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 18px;
-        }
-
-        .skill-card {
-            background: white;
-            border: 1px solid var(--border);
-            padding: 22px 15px;
-            border-radius: 12px;
-            text-align: center;
-            font-weight: 700;
-            color: var(--navy);
-            transition: 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(23,26,53,0.08);
-        }
-
-        /* PROJECTS */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
-
-        .project-card {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            border: 1px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            transition: 0.3s;
-            box-shadow: 0 5px 20px rgba(23,26,53,0.03);
-        }
-
-        .project-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 15px 35px rgba(23,26,53,0.09);
-            border-color: var(--lavender);
-        }
-
-        .project-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-
-        .project-category {
-            background: var(--lavender-light);
-            color: #7866b4;
-            padding: 6px 12px;
-            border-radius: 30px;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
-
-        .project-number {
-            color: #b3a9cf;
-            font-weight: 700;
-            font-size: 14px;
-        }
-
-        .project-card h3 {
-            color: var(--navy);
-            font-size: 21px;
-            line-height: 1.4;
-            margin-bottom: 12px;
-        }
-
-        .project-card p {
-            color: var(--muted);
-            font-size: 14px;
-            margin-bottom: 20px;
-        }
-
-        .project-tech {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin-top: auto;
-            margin-bottom: 22px;
-        }
-
-        .project-tech span {
-            background: #f5f3f9;
-            color: #68647c;
-            padding: 5px 10px;
-            border-radius: 5px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .project-links {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .project-links a {
-            font-size: 13px;
-            font-weight: 700;
-            padding: 9px 15px;
-            border-radius: 6px;
-            background: var(--navy);
-            color: white;
-            transition: 0.3s;
-        }
-
-        .project-links a:hover {
-            background: #8c7bc6;
-            transform: translateY(-2px);
-        }
-
-        .project-links a.secondary {
-            background: var(--lavender-light);
-            color: var(--navy);
-        }
-
-        .project-links a.secondary:hover {
-            background: #ded6f5;
-        }
-
-        /* EDUCATION */
-        .education-section {
-            background: #f0edf8;
-        }
-
-        .education-card {
-            max-width: 750px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 14px;
-            border-left: 5px solid var(--lavender);
-        }
-
-        .education-card h3 {
-            color: var(--navy);
-            font-size: 21px;
-        }
-
-        .education-card p {
-            color: var(--muted);
-            margin-top: 7px;
-        }
-
-        /* CERTIFICATES */
-        .certificates-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-        }
-
-        .certificate-card {
-            background: white;
-            border: 1px solid var(--border);
-            padding: 23px;
-            border-radius: 12px;
-            transition: 0.3s;
-        }
-
-        .certificate-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--lavender);
-        }
-
-        .certificate-card h3 {
-            font-size: 15px;
-            color: var(--navy);
-            line-height: 1.5;
-        }
-
-        .certificate-card p {
-            color: var(--muted);
-            font-size: 12px;
-            margin-top: 8px;
-        }
-
-        /* CONTACT */
-        .contact-section {
-            background: var(--navy);
-            color: white;
-        }
-
-        .contact-section .section-heading h2 {
-            color: white;
-        }
-
-        .contact-section .section-heading p {
-            color: #c4c2d5;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            text-align: center;
-        }
-
-        .contact-card {
-            background: #242846;
-            padding: 25px 15px;
-            border-radius: 12px;
-        }
-
-        .contact-card h3 {
-            color: #c7baf0;
-            font-size: 15px;
-            margin-bottom: 8px;
-        }
-
-        .contact-card a,
-        .contact-card p {
-            color: #eeedf5;
-            font-size: 13px;
-            overflow-wrap: anywhere;
-        }
-
-        footer {
-            background: #111329;
-            color: #c4c2d5;
-            padding: 22px;
-            text-align: center;
-            font-size: 13px;
-        }
-
-        /* RESPONSIVE */
-        @media (max-width: 800px) {
-            .hero-content {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .hero-description {
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .hero-buttons {
-                justify-content: center;
-            }
-
-            .hero-card {
-                max-width: 400px;
-                margin: auto;
-                width: 100%;
-            }
-
-            .skills-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .certificates-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .nav-links {
-                gap: 12px;
-                flex-wrap: wrap;
-                justify-content: flex-end;
-            }
-        }
-
-        @media (max-width: 600px) {
-            nav {
-                padding: 15px 0;
-                flex-direction: column;
-            }
-
-            .nav-links {
-                justify-content: center;
-                gap: 13px;
-            }
-
-            .nav-links a {
-                font-size: 12px;
-            }
-
-            .projects-grid,
-            .certificates-grid,
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                padding: 65px 0;
-            }
-
-            .section-heading h2 {
-                font-size: 31px;
-            }
-
-            .project-card {
-                padding: 23px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jayashree P O | Portfolio</title>
+<meta name="description" content="Jayashree P O - Electronics and Communication Engineering Student Portfolio">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #171a35;
+    --lavender: #a99bdc;
+    --lavender-dark: #8170bb;
+    --lavender-light: #f0edfa;
+    --cream: #faf8f4;
+    --white: #ffffff;
+    --text: #34364d;
+    --muted: #77788b;
+    --border: #e9e4f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250,248,244,0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+}
+
+nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--lavender-dark);
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--lavender-dark);
+}
+
+/* HERO */
+
+.hero {
+    padding: 105px 0;
+    background: linear-gradient(125deg, #faf8f4, #eeeafb);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    color: var(--lavender-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--lavender-dark);
+}
+
+.hero-description {
+    max-width: 580px;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: white;
+    border: 1px solid var(--navy);
+}
+
+.btn-primary:hover {
+    background: var(--lavender-dark);
+    border-color: var(--lavender-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid var(--navy);
+    color: var(--navy);
+}
+
+.btn-outline:hover {
+    background: var(--lavender-light);
+}
+
+.hero-card {
+    background: var(--navy);
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 22px;
+    color: white;
+    box-shadow: 0 20px 45px rgba(23,26,53,0.15);
+}
+
+.initials {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    margin: auto auto 22px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg,#d7ccf4,#9583d0);
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.hero-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+.hero-card p {
+    color: #d4d2e6;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: var(--navy);
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+/* ABOUT */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.about-content p + p {
+    margin-top: 16px;
+}
+
+/* SKILLS */
+
+.skills-section {
+    background: #f0edfa;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: white;
+    padding: 22px 15px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--navy);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23,26,53,.08);
+}
+
+/* PROFESSIONAL PROJECTS */
+
+#projects {
+    background: var(--cream);
+}
+
+#projects .section-heading {
+    margin-bottom: 55px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 28px;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    background: white;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.35s ease;
+    box-shadow: 0 5px 22px rgba(23,26,53,.035);
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg,#8d7bc7,#c8b9f3);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: 0.35s;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+    border-color: #c9bce9;
+    box-shadow: 0 20px 45px rgba(23,26,53,.10);
+}
+
+.project-card:hover::before {
+    transform: scaleX(1);
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.project-category {
+    display: inline-block;
+    background: var(--lavender-light);
+    color: #7865b3;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.project-number {
+    font-family: 'Playfair Display',serif;
+    font-size: 25px;
+    color: #d9d2eb;
+    font-weight: 700;
+}
+
+.project-card h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    color: var(--navy);
+    margin-bottom: 14px;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: auto;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    background: #f7f5fa;
+    border: 1px solid #ebe6f3;
+    color: #55536c;
+    padding: 6px 11px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.project-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    border-radius: 7px;
+    background: var(--navy);
+    border: 1px solid var(--navy);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    background: var(--lavender-dark);
+    border-color: var(--lavender-dark);
+    transform: translateY(-3px);
+}
+
+.project-links a.secondary {
+    background: transparent;
+    color: var(--navy);
+    border-color: #dcd6e9;
+}
+
+.project-links a.secondary:hover {
+    background: var(--lavender-light);
+    border-color: var(--lavender);
+}
+
+/* FEATURED PROJECT */
+
+.project-card.featured {
+    background: linear-gradient(135deg,#fff,#f4f0fc);
+    border: 1px solid #c9bce9;
+}
+
+.project-card.featured::after {
+    content: "FEATURED PROJECT";
+    position: absolute;
+    top: 23px;
+    right: -35px;
+    background: var(--lavender-dark);
+    color: white;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding: 7px 40px;
+    transform: rotate(35deg);
+}
+
+/* PORTFOLIO LINK */
+
+.portfolio-live-link {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.portfolio-live-link p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+/* EDUCATION */
+
+.education-section {
+    background: #f0edfa;
+}
+
+.education-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 32px;
+    border-radius: 14px;
+    border-left: 5px solid var(--lavender);
+}
+
+.education-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.education-card p {
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+/* CERTIFICATES */
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.certificate-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 23px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--lavender);
+    box-shadow: 0 10px 25px rgba(23,26,53,.07);
+}
+
+.certificate-card h3 {
+    color: var(--navy);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.certificate-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: var(--navy);
+    color: white;
+}
+
+.contact-section .section-heading h2 {
+    color: white;
+}
+
+.contact-section .section-heading p {
+    color: #c4c2d5;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.contact-card {
+    background: #242846;
+    padding: 25px 15px;
+    border-radius: 12px;
+}
+
+.contact-card h3 {
+    color: #c7baf0;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.contact-card a,
+.contact-card p {
+    color: #eeedf5;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    color: #c7baf0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111329;
+    color: #c4c2d5;
+    padding: 22px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-card {
+        max-width: 400px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .certificates-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 15px 0;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .projects-grid,
+    .certificates-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 25px;
+        min-height: auto;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <div class="container">
-            <nav>
-                <a href="#home" class="logo">JP<span>.</span></a>
+<!-- NAVBAR -->
+<header>
+<div class="container">
+<nav>
+    <a href="#home" class="logo">JP<span>.</span></a>
 
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#certificates">Certificates</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+    <div>
+        <p class="eyebrow">Welcome to my portfolio</p>
+
+        <h1>Hello, I'm <span>Jayashree P O</span></h1>
+
+        <p class="hero-description">
+            An Electronics and Communication Engineering student
+            passionate about technology, software development,
+            problem-solving and building meaningful digital solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+
+            <a href="./Jayashree-Resume.pdf"
+               class="btn btn-outline"
+               target="_blank">
+                View Resume ↗
+            </a>
         </div>
-    </header>
+    </div>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
-        <div class="container hero-content">
+    <div class="hero-card">
+        <div class="initials">JP</div>
+        <h3>Jayashree P O</h3>
+        <p>B.E. Electronics and Communication Engineering</p>
+        <p>Technology Enthusiast | Developer</p>
+    </div>
 
-            <div>
-                <p class="eyebrow">Welcome to my portfolio</p>
+</div>
+</section>
 
-                <h1>Hello, I'm <span>Jayashree P O</span></h1>
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
 
-                <p class="hero-description">
-                    An Electronics and Communication Engineering student
-                    passionate about technology, software development,
-                    problem-solving and building meaningful digital solutions.
-                </p>
+    <div class="section-heading">
+        <p class="eyebrow">Get to know me</p>
+        <h2>About Me</h2>
+    </div>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Explore Projects</a>
+    <div class="about-content">
+        <p>
+            I am an Electronics and Communication Engineering student
+            at Prathyusha Engineering College with a strong interest
+            in software development and emerging technologies.
+        </p>
 
-                    <a href="./Jayashree-Resume.pdf"
-                       class="btn btn-outline"
-                       target="_blank">
-                        View Resume ↗
-                    </a>
-                </div>
+        <p>
+            I enjoy learning new technologies, developing practical
+            projects and exploring how technology can solve real-world
+            problems. I believe in continuous learning, teamwork
+            and improving myself through every experience.
+        </p>
+
+        <p>
+            My goal is to build a successful career in the technology
+            field by combining technical knowledge, creativity
+            and problem-solving skills.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section" id="skills">
+<div class="container">
+
+    <div class="section-heading">
+        <p class="eyebrow">What I work with</p>
+        <h2>Technical Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skill-card">HTML & CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React.js</div>
+        <div class="skill-card">Node.js</div>
+        <div class="skill-card">Express.js</div>
+        <div class="skill-card">MongoDB</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">SQL</div>
+    </div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+    <div class="section-heading">
+        <p class="eyebrow">My Recent Work</p>
+        <h2>Featured Projects</h2>
+        <p>Explore my projects, practical experience and development journey.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- GREEN TRACK -->
+        <div class="project-card featured">
+            <div class="project-top">
+                <span class="project-category">Full Stack Development</span>
+                <span class="project-number">01</span>
             </div>
 
-            <div class="hero-card">
-                <div class="initials">JP</div>
-                <h3>Jayashree P O</h3>
-                <p>B.E. Electronics and Communication Engineering</p>
-                <p>Technology Enthusiast | Developer</p>
+            <h3>GreenTrack – Smart Waste Management System</h3>
+
+            <p>
+                A MERN stack-based web application that enables users
+                to report garbage issues and allows administrators
+                to monitor reports, manage waste collection and update
+                report statuses efficiently.
+            </p>
+
+            <div class="project-tech">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
             </div>
 
-        </div>
-    </section>
+            <div class="project-links">
+                <a href="https://smart-waste-management-frontend-jade.vercel.app/admin-dashboard"
+                   target="_blank" rel="noopener noreferrer">
+                    Live Demo ↗
+                </a>
 
-    <!-- ABOUT -->
-    <section id="about">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">Get to know me</p>
-                <h2>About Me</h2>
-            </div>
-
-            <div class="about-content">
-                <p>
-                    I am an Electronics and Communication Engineering student
-                    at Prathyusha Engineering College with a strong interest
-                    in software development and emerging technologies.
-                </p>
-
-                <p>
-                    I enjoy learning new technologies, developing practical
-                    projects and exploring how technology can solve
-                    real-world problems. I believe in continuous learning,
-                    teamwork and improving myself through every experience.
-                </p>
-
-                <p>
-                    My goal is to build a successful career in the technology
-                    field by combining technical knowledge, creativity
-                    and problem-solving skills.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="skills-section" id="skills">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">What I work with</p>
-                <h2>Technical Skills</h2>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-card">HTML & CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">React.js</div>
-                <div class="skill-card">Node.js</div>
-                <div class="skill-card">Express.js</div>
-                <div class="skill-card">MongoDB</div>
-                <div class="skill-card">Python</div>
-                <div class="skill-card">SQL</div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">My recent work</p>
-                <h2>Featured Projects</h2>
-                <p>Projects that reflect my learning and technical journey.</p>
-            </div>
-
-            <div class="projects-grid">
-
-                <!-- PROJECT 1 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">Full Stack Development</span>
-                        <span class="project-number">01</span>
-                    </div>
-
-                    <h3>GreenTrack – Smart Waste Management System</h3>
-
-                    <p>
-                        A MERN stack-based web application that enables users
-                        to report garbage issues and allows administrators
-                        to monitor reports, manage waste collection and update
-                        report statuses efficiently.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>MongoDB</span>
-                        <span>Express.js</span>
-                        <span>React.js</span>
-                        <span>Node.js</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://smart-waste-management-frontend-jade.vercel.app/admin-dashboard"
-                           target="_blank" rel="noopener noreferrer">
-                            Live Demo ↗
-                        </a>
-
-                        <a class="secondary"
-                           href="https://github.com/12Jayashree/Smart-Waste-management"
-                           target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PROJECT 2 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">Web Development</span>
-                        <span class="project-number">02</span>
-                    </div>
-
-                    <h3>Income & Expense Tracker</h3>
-
-                    <p>
-                        A web application designed to track income and
-                        expenses, helping users manage their financial
-                        activities and understand their spending patterns.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://incomeandexpensetracker-tau.vercel.app/"
-                           target="_blank" rel="noopener noreferrer">
-                            Live Demo ↗
-                        </a>
-
-                        <a class="secondary"
-                           href="https://github.com/12Jayashree/Module---1"
-                           target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PROJECT 3 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">Web Development</span>
-                        <span class="project-number">03</span>
-                    </div>
-
-                    <h3>E-Commerce Storefront</h3>
-
-                    <p>
-                        An e-commerce storefront project featuring a
-                        user-friendly shopping interface and product
-                        browsing experience.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://ecommercestorefront-kohl.vercel.app/"
-                           target="_blank" rel="noopener noreferrer">
-                            Live Demo ↗
-                        </a>
-
-                        <a class="secondary"
-                           href="https://github.com/12Jayashree/Module-2-new"
-                           target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PROJECT 4 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">Backend Development</span>
-                        <span class="project-number">04</span>
-                    </div>
-
-                    <h3>Task Management System</h3>
-
-                    <p>
-                        A backend application that provides REST APIs
-                        to create, manage and organize tasks using
-                        Node.js, Express.js and MongoDB.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Node.js</span>
-                        <span>Express.js</span>
-                        <span>MongoDB</span>
-                        <span>REST API</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://github.com/12Jayashree/task-management-system"
-                           target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PROJECT 5 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">Semiconductor</span>
-                        <span class="project-number">05</span>
-                    </div>
-
-                    <h3>AI-Based Restoration of Degraded Images for Semiconductor Inspection</h3>
-
-                    <p>
-                        A project focused on using AI-based image restoration
-                        techniques to improve degraded images for
-                        semiconductor inspection applications.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Artificial Intelligence</span>
-                        <span>Image Processing</span>
-                        <span>Semiconductor</span>
-                    </div>
-                </div>
-
-                <!-- PROJECT 6 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">TN WISE</span>
-                        <span class="project-number">06</span>
-                    </div>
-
-                    <h3>Wearable Device for Enhanced Audio and Visual Alerts</h3>
-
-                    <p>
-                        A wearable technology project focused on providing
-                        enhanced audio and visual alerts through an
-                        assistive device concept.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Wearable Technology</span>
-                        <span>IoT</span>
-                        <span>Electronics</span>
-                    </div>
-                </div>
-
-                <!-- PROJECT 7 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">TN IMPACT</span>
-                        <span class="project-number">07</span>
-                    </div>
-
-                    <h3>IoT and AI-Powered Cold Chain Monitoring System</h3>
-
-                    <p>
-                        A resilient IoT and AI-powered cold chain monitoring
-                        concept with predictive alerting and continuous
-                        end-to-end data logging and compliance.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>IoT</span>
-                        <span>Artificial Intelligence</span>
-                        <span>Predictive Alerts</span>
-                    </div>
-                </div>
-
-                <!-- PROJECT 8 -->
-                <div class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">FPGA & Embedded Systems</span>
-                        <span class="project-number">08</span>
-                    </div>
-
-                    <h3>FPGA-Based Real-Time Temperature Monitoring and Predictive Thermal Management System</h3>
-
-                    <p>
-                        A project focused on real-time temperature monitoring
-                        and predictive thermal management using intelligent
-                        sensor interfaces and FPGA technology.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>FPGA</span>
-                        <span>Embedded Systems</span>
-                        <span>Sensor Interfaces</span>
-                    </div>
-                </div>
-
+                <a class="secondary"
+                   href="https://github.com/12Jayashree/Smart-Waste-management"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
             </div>
         </div>
-    </section>
 
-    <!-- EDUCATION -->
-    <section class="education-section" id="education">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">Academic background</p>
-                <h2>Education</h2>
+        <!-- INCOME TRACKER -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">Web Development</span>
+                <span class="project-number">02</span>
             </div>
 
-            <div class="education-card">
-                <h3>Bachelor of Engineering – Electronics and Communication Engineering</h3>
-                <p>Prathyusha Engineering College</p>
-                <p>2024 – 2028</p>
+            <h3>Income & Expense Tracker</h3>
+
+            <p>
+                A financial tracking application that helps users
+                record income and expenses and monitor their
+                spending activities.
+            </p>
+
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
             </div>
 
-        </div>
-    </section>
+            <div class="project-links">
+                <a href="https://incomeandexpensetracker-tau.vercel.app/"
+                   target="_blank" rel="noopener noreferrer">
+                    Live Demo ↗
+                </a>
 
-    <!-- CERTIFICATES -->
-    <section id="certificates">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">Learning & achievements</p>
-                <h2>Certifications & Achievements</h2>
-            </div>
-
-            <div class="certificates-grid">
-
-                <div class="certificate-card">
-                    <h3>YUVA AI For All</h3>
-                    <p>TCS iON / IndiaAI</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>VLSI Course</h3>
-                    <p>Technical Learning</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>From Relational Model (SQL) to MongoDB Document Model</h3>
-                    <p>MongoDB</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Getting Started with Cloud</h3>
-                    <p>HPE</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Introduction to Cyber Security</h3>
-                    <p>Great Learning</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Get Started with Microsoft Copilot</h3>
-                    <p>Microsoft</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Soft Skills</h3>
-                    <p>NPTEL / IIT Roorkee</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Two-Day Workshop on VLSI Design and Semiconductor Industry</h3>
-                    <p>ChipXpert Technologies</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>KIMO AI Workshop</h3>
-                    <p>Workshop Participation</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Project Excellence</h3>
-                    <p>ExcelR</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>IEEE Xplore Participation</h3>
-                    <p>Technical Participation</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>E-Quiz Competition – 6th Anniversary of NEP Implementation</h3>
-                    <p>Participation</p>
-                </div>
-
-                <div class="certificate-card">
-                    <h3>Smart India Hackathon</h3>
-                    <p>Participation</p>
-                </div>
-
+                <a class="secondary"
+                   href="https://github.com/12Jayashree/Module---1"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
             </div>
         </div>
-    </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">Let's connect</p>
-                <h2>Get In Touch</h2>
-                <p>Feel free to connect with me for opportunities and collaboration.</p>
+        <!-- ECOMMERCE -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">Web Development</span>
+                <span class="project-number">03</span>
             </div>
 
-            <div class="contact-grid">
+            <h3>E-Commerce Storefront</h3>
 
-                <div class="contact-card">
-                    <h3>Email</h3>
-                    <a href="mailto:jayashreejothi73@gmail.com">
-                        jayashreejothi73@gmail.com
-                    </a>
-                </div>
+            <p>
+                A user-friendly e-commerce storefront designed
+                to provide product browsing and a smooth
+                online shopping experience.
+            </p>
 
-                <div class="contact-card">
-                    <h3>Phone</h3>
-                    <a href="tel:+919789501384">
-                        +91 97895 01384
-                    </a>
-                </div>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
 
-                <div class="contact-card">
-                    <h3>LinkedIn</h3>
-                    <a href="https://linkedin.com/in/jayashree-po-0a3a5232b"
-                       target="_blank" rel="noopener noreferrer">
-                        View LinkedIn Profile ↗
-                    </a>
-                </div>
+            <div class="project-links">
+                <a href="https://ecommercestorefront-kohl.vercel.app/"
+                   target="_blank" rel="noopener noreferrer">
+                    Live Demo ↗
+                </a>
 
-                <div class="contact-card">
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/12Jayashree"
-                       target="_blank" rel="noopener noreferrer">
-                        View GitHub Profile ↗
-                    </a>
-                </div>
-
-                <div class="contact-card">
-                    <h3>Portfolio</h3>
-                    <a href="https://12jayashree.github.io/jayashree-portfolio/"
-                       target="_blank" rel="noopener noreferrer">
-                        Visit Portfolio ↗
-                    </a>
-                </div>
-
-                <div class="contact-card">
-                    <h3>Resume</h3>
-                    <a href="./Jayashree-Resume.pdf" target="_blank">
-                        View Resume ↗
-                    </a>
-                </div>
-
+                <a class="secondary"
+                   href="https://github.com/12Jayashree/Module-2-new"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
             </div>
         </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Jayashree P O. Designed with passion and purpose.</p>
-    </footer>
+        <!-- TASK MANAGEMENT -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">Backend Development</span>
+                <span class="project-number">04</span>
+            </div>
+
+            <h3>Task Management System</h3>
+
+            <p>
+                A backend application developed to create,
+                manage and organize tasks through REST APIs.
+            </p>
+
+            <div class="project-tech">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>REST API</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://github.com/12Jayashree/task-management-system"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+            </div>
+        </div>
+
+        <!-- SEMICONDUCTOR PROJECT -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">Semiconductor</span>
+                <span class="project-number">05</span>
+            </div>
+
+            <h3>AI-Based Restoration of Degraded Images for Semiconductor Inspection</h3>
+
+            <p>
+                An AI-based project focused on restoring degraded
+                images to support improved semiconductor inspection.
+            </p>
+
+            <div class="project-tech">
+                <span>Artificial Intelligence</span>
+                <span>Image Processing</span>
+                <span>Semiconductor</span>
+            </div>
+        </div>
+
+        <!-- TN WISE -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">TN WISE</span>
+                <span class="project-number">06</span>
+            </div>
+
+            <h3>Wearable Device for Enhanced Audio and Visual Alerts</h3>
+
+            <p>
+                A wearable technology concept designed to provide
+                enhanced audio and visual alerts through an
+                assistive device.
+            </p>
+
+            <div class="project-tech">
+                <span>Wearable Technology</span>
+                <span>IoT</span>
+                <span>Electronics</span>
+            </div>
+        </div>
+
+        <!-- TN IMPACT -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">TN IMPACT</span>
+                <span class="project-number">07</span>
+            </div>
+
+            <h3>IoT and AI-Powered Cold Chain Monitoring System</h3>
+
+            <p>
+                A resilient IoT and AI-powered cold chain monitoring
+                solution with predictive alerting and continuous
+                end-to-end data logging and compliance.
+            </p>
+
+            <div class="project-tech">
+                <span>IoT</span>
+                <span>Artificial Intelligence</span>
+                <span>Predictive Alerts</span>
+            </div>
+        </div>
+
+        <!-- FPGA PROJECT -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-category">FPGA & Embedded Systems</span>
+                <span class="project-number">08</span>
+            </div>
+
+            <h3>FPGA-Based Real-Time Temperature Monitoring and Predictive Thermal Management System</h3>
+
+            <p>
+                A real-time temperature monitoring and predictive
+                thermal management project using intelligent
+                sensor interfaces.
+            </p>
+
+            <div class="project-tech">
+                <span>FPGA</span>
+                <span>Embedded Systems</span>
+                <span>Sensor Interfaces</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="portfolio-live-link">
+        <p>Discover more about my work and professional journey.</p>
+        <a href="https://12jayashree.github.io/jayashree-portfolio/"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-primary">
+            Visit My Live Portfolio ↗
+        </a>
+    </div>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education-section" id="education">
+<div class="container">
+
+    <div class="section-heading">
+        <p class="eyebrow">Academic Background</p>
+        <h2>Education</h2>
+    </div>
+
+    <div class="education-card">
+        <h3>Bachelor of Engineering – Electronics and Communication Engineering</h3>
+        <p>Prathyusha Engineering College</p>
+        <p>2024 – 2028</p>
+    </div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<div class="container">
+
+    <div class="section-heading">
+        <p class="eyebrow">Learning & Achievements</p>
+        <h2>Certifications & Achievements</h2>
+    </div>
+
+    <div class="certificates-grid">
+
+        <div class="certificate-card">
+            <h3>YUVA AI For All</h3>
+            <p>TCS iON / IndiaAI</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>VLSI Course</h3>
+            <p>Technical Learning</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>From Relational Model (SQL) to MongoDB Document Model</h3>
+            <p>MongoDB</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Getting Started with Cloud</h3>
+            <p>HPE</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Introduction to Cyber Security</h3>
+            <p>Great Learning</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Get Started with Microsoft Copilot</h3>
+            <p>Microsoft</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Soft Skills</h3>
+            <p>NPTEL / IIT Roorkee</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Two-Day Workshop on VLSI Design and Semiconductor Industry</h3>
+            <p>ChipXpert Technologies</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>KIMO AI Workshop</h3>
+            <p>Workshop Participation</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Project Excellence</h3>
+            <p>ExcelR</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>IEEE Xplore Participation</h3>
+            <p>Technical Participation</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>E-Quiz Competition – 6th Anniversary of NEP Implementation</h3>
+            <p>Participation</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Smart India Hackathon</h3>
+            <p>Participation</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+<div class="container">
+
+    <div class="section-heading">
+        <p class="eyebrow">Let's Connect</p>
+        <h2>Get In Touch</h2>
+        <p>Feel free to connect with me for opportunities and collaboration.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <a href="mailto:jayashreejothi73@gmail.com">
+                jayashreejothi73@gmail.com
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <a href="tel:+919789501384">
+                +91 97895 01384
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <a href="https://linkedin.com/in/jayashree-po-0a3a5232b"
+               target="_blank" rel="noopener noreferrer">
+                View LinkedIn Profile ↗
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>GitHub</h3>
+            <a href="https://github.com/12Jayashree"
+               target="_blank" rel="noopener noreferrer">
+                View GitHub Profile ↗
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Portfolio</h3>
+            <a href="https://12jayashree.github.io/jayashree-portfolio/"
+               target="_blank" rel="noopener noreferrer">
+                Visit Portfolio ↗
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Resume</h3>
+            <a href="./Jayashree-Resume.pdf" target="_blank">
+                View Resume ↗
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Jayashree P O. Designed with passion and purpose.</p>
+</footer>
 
 </body>
 </html>
